@@ -2,16 +2,16 @@
 
 date: 2026-12-02
 url: (à venir après publication)
-statut: brouillon
+statut: valide
 sujet: Robots, régies, agents d'achat : qui entre vraiment sur votre site ?
 
 ---
 
 # Robots, régies, agents d'achat : qui entre vraiment sur votre site ?
 
-> Blog Digital-V · Article hebdo · Brouillon déposé le 30/11/2026 pour le créneau du mercredi 02/12/2026.
-> Statut : en attente de décision dans NocoDB Publications. « Refusé » écarte le sujet. Pour publier le mercredi 02/12 : mettre la ligne à « À publier » avant le passage de 06h00 UTC du mardi 01/12, ou la passer à « Validé » avant le 09h45 UTC du jour du créneau si une bascule est armée. Aucune publication avant.
-> Sources : Search Engine Journal (26/11/2026), Blog du Modérateur (25/11/2026), Abondance (23/11/2026). Aucun chiffre client, aucune coordonnée, aucune donnée personnelle dans ce texte.
+> Blog Digital-V · Article hebdo · Sujet et brouillon validés le 30/11/2026 pour le créneau du mercredi 02/12/2026, 08h Paris.
+> Statut NocoDB Publications : « Validé ». Une bascule armée le 02/12 à 05h45 UTC passe la ligne en « À publier », puis le cron de publication de 06h00 UTC met l'article en ligne ; le passage de 10h30 UTC sert de rattrapage le même jour. « Refusé » écarte le sujet.
+> Sources : Search Engine Journal (26/11/2026), page Google « Allow Google-Agent traffic » (17/11/2026), Abondance (23/11/2026). Aucun chiffre client, aucune coordonnée, aucune donnée personnelle dans ce texte.
 
 ---
 
@@ -61,7 +61,7 @@ Ce cas n'appelle pas une réponse technique compliquée. Il appelle une décisio
 
 ### Section 4 : Les agents qui agissent, pas seulement qui lisent
 
-Le 25 novembre 2026, le Blog du Modérateur a détaillé le guide que Google publie pour reconnaître Google-Agent, l'agent qui navigue et agit pour le compte d'un utilisateur : ouverture d'une fiche produit, ajout au panier, réservation. Le même article rappelle que les pare-feux et les anti-bots le bloquent souvent par défaut.
+Le 17 novembre 2026, Google a publié une page de documentation intitulée « Allow Google-Agent traffic », pour aider les sites à laisser passer l'agent qui navigue et agit pour le compte d'un utilisateur : ouverture d'une fiche produit, ajout au panier, réservation. Le guide rappelle que les pare-feux et les anti-bots le bloquent souvent par défaut, et que la règle d'autorisation doit s'évaluer avant les blocages génériques d'agents pour être efficace.
 
 C'est le renversement le plus important de l'année pour un site marchand ou de service. Pendant vingt ans, un visiteur automatisé était un problème, un scrapeur, un concurrent, un robot de spam. Une partie de ces visiteurs est désormais un client qui délègue une tâche à un employé numérique, exactement comme une entreprise délègue une commande fournisseur à son propre assistant.
 
@@ -121,5 +121,5 @@ Oui. Elle demande quatre colonnes, une date et un nom, pas un service informatiq
 - CTA unique vers digital-vpartners.com ✓
 - Méta description dans la fourchette 80 à 160 caractères ✓
 - Six sections et six questions de FAQ, structure attendue par publish_blog_article.py ✓
-- Faits et chiffres : Search Engine Journal 26/11/2026 (pageburst, robots.txt ignoré, chaînes d'agent imitant Chrome), Blog du Modérateur 25/11/2026 (guide Google-Agent, blocage par défaut), Abondance 23/11/2026 (groupe __usage_ai_training de 42 robots ajouté au robots.txt de Google entre le 17 et le 22/11). Aucune autre source, aucun chiffre ajouté.
+- Faits et chiffres : Search Engine Journal 26/11/2026 (pageburst, robots.txt ignoré, chaînes d'agent imitant Chrome), page Google « Allow Google-Agent traffic » du 17/11/2026 (agent qui agit, blocage par défaut par les pare-feux et anti-bots, priorité des règles), Abondance 23/11/2026 (groupe __usage_ai_training de 42 robots ajouté au robots.txt de Google entre le 17 et le 22/11). Chaque fait a été revérifié le 30/11/2026 à la source avant validation. Aucune autre source, aucun chiffre ajouté.
 - Différenciation : le blog du 25/11 portait sur le responsable des renseignements personnels (Loi 25), celui du 18/11 sur la surface d'exposition externe. Le post LinkedIn page du 03/11 posait la question « robots.txt : avez-vous laissé entrer les IA ? » ; cet article va plus loin sur les moteurs de rendu et les agents qui agissent, avec les faits de novembre 2026.
