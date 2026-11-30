@@ -1,5 +1,5 @@
 ---
-date: 2026-11-11
+date: 2026-12-09
 url: (à venir après publication)
 statut: brouillon
 sujet: Audit de visibilité IA : ce qu'on mesure vraiment, et ce qu'aucun outil ne peut mesurer
@@ -7,7 +7,7 @@ sujet: Audit de visibilité IA : ce qu'on mesure vraiment, et ce qu'aucun outil 
 
 # Audit de visibilité IA : ce qu'on mesure vraiment, et ce qu'aucun outil ne peut mesurer
 
-> Blog Digital-V · Article hebdo · Brouillon déposé le 26/10/2026 pour le créneau du mercredi 11/11/2026.
+> Blog Digital-V · Article hebdo · Brouillon déposé le 26/10/2026, replacé le 30/11/2026 sur le créneau du mercredi 09/12/2026 (créneau du 11/11/2026 non publié, carte To-dos 417).
 > Statut : en attente de décision dans NocoDB Publications (ligne créée au statut « Brouillon » par pub_sync). Passer à « Validé » pour armer le créneau, « Refusé » pour écarter le sujet. Aucune publication avant.
 > Sources : méthode interne Digital-V (panel de questions figé, relevé daté, sources citées) ; constat publié le 02/10/2026 sur la lisibilité IA de notre propre site ; aucun chiffre client, aucun compteur Elmo, aucune coordonnée dans ce texte.
 

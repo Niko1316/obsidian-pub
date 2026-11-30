@@ -1,5 +1,5 @@
 ---
-date_publication: 2026-11-12
+date_publication: 2027-01-07
 heure_publication: 16:00 (Paris)
 format: texte
 statut: a-valider
