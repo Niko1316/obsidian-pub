@@ -29,3 +29,6 @@ La visibilité dans les IA se pilote quand elle se mesure. Le reste est une impr
 Notre pré-diagnostic part de ces questions-là : digital-vpartners.com
 
 #VisibilitéIA #GEO #SEO #PME #Digital-VPartners
+
+## Visuel
+2026-12-15-une-reponse-ia-n-est-pas-une-mesure-visuel.png

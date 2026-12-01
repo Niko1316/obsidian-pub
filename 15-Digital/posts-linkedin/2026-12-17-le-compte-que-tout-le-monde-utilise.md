@@ -29,3 +29,6 @@ Ce n'est pas de la méfiance envers les équipes. C'est la seule façon de répo
 Pour cartographier ces accès avant d'en parler à personne : digital-vpartners.com
 
 #Cybersécurité #PME #MotsDePasse #Accès #DigitalVPartners
+
+## Visuel
+2026-12-17-le-compte-que-tout-le-monde-utilise-visuel.png
