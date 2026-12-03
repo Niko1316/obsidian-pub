@@ -1,8 +1,9 @@
 ---
+linkedin_id: urn:li:share:7534256627370270720
 date_publication: 2026-12-03
 heure_publication: 16:00 (Paris)
 format: texte
-statut: a-valider
+statut: publie
 sujet: Une demande d'accès arrive : les trente jours ont commencé
 pilier: conformite
 canal: linkedin
@@ -24,11 +25,8 @@ Un quatrième point est souvent oublié : les demandes des salariés. Un employ�
 
 Le test que je propose à un dirigeant : envoyer soi-même une demande d'accès à sa propre entreprise, depuis une adresse externe, et chronométrer. Si la réponse arrive dans les délais, avec une trace et une vérification d'identité, le circuit existe. Sinon, il manque une procédure d'une page, pas un juriste.
 
-Le dirigeant garde la décision. Le circuit, lui, se écrit une fois et se révise une fois par an.
+Le dirigeant garde la décision. Le circuit, lui, s'écrit une fois et se révise une fois par an.
 
 Pour écrire ce circuit et les documents qui vont avec : digital-vpartners.com
 
 #Loi25 #ProtectionDesDonnées #Conformité #PME #Digital-VPartners
-
-## Visuel
-2026-12-03-demande-acces-trente-jours-ont-commence-visuel.png
