@@ -27,3 +27,6 @@ Notre audit de conformité est documentaire : nous ne touchons ni à vos systèm
 Pour situer votre entreprise avant le prochain achat : digital-vpartners.com
 
 #Loi25 #ProtectionDesDonnées #Conformité #PME #Digital-VPartners
+
+## Visuel
+2026-12-24-evaluation-avant-de-signer-l-outil-visuel.png
