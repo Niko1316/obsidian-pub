@@ -1,3 +1,8 @@
+---
+date: 2026-12-14
+type: note
+tags: []
+---
 ---  
 date_publication: 2026-12-31  
 heure_publication: 16:00 (Paris)  
