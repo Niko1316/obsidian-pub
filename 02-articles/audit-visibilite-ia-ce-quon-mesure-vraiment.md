@@ -1,9 +1,9 @@
 ---
-date: 2026-12-16
+date: 2026-12-17
 url: (à venir après publication)
 statut: brouillon
 sujet: Audit de visibilité IA : ce qu'on mesure vraiment
----
+
 
 # Audit de visibilité IA : ce qu'on mesure vraiment
 
